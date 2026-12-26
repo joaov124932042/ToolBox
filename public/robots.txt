@@ -1,0 +1,4 @@
+# Regras do ToolBox
+
+User-agent: *
+Allow: /

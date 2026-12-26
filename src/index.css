@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-slate-800 antialiased;
+  }
+  .dark body {
+    @apply bg-[#0b0d16] text-slate-200;
+  }
+}
+
+@layer components {
+  .card-surface {
+    @apply rounded-2xl border border-slate-200 bg-white shadow-sm;
+  }
+  .dark .card-surface {
+    @apply border-white/10 bg-white/[0.03];
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-violet-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-blue-900/20 transition-all duration-200 hover:brightness-110 hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 px-5 py-2.5 text-sm font-semibold text-slate-700 transition-all duration-200 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .dark .btn-secondary {
+    @apply border-white/15 text-slate-200 hover:bg-white/10;
+  }
+  .field-label {
+    @apply mb-1.5 block text-sm font-medium text-slate-700;
+  }
+  .dark .field-label {
+    @apply text-slate-300;
+  }
+  .field-input {
+    @apply w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 outline-none transition-colors focus:border-blue-500 focus:ring-2 focus:ring-blue-500/30;
+  }
+  .dark .field-input {
+    @apply border-white/15 bg-white/5 text-slate-100 placeholder-slate-500;
+  }
+}
+
+/* Ad placeholder — reserved for future AdSense integration */
+.ad-slot {
+  @apply mx-auto my-10 flex h-24 w-full max-w-4xl items-center justify-center rounded-xl border border-dashed border-slate-300 text-xs tracking-wide text-slate-400;
+}
+.dark .ad-slot {
+  @apply border-white/10 text-slate-600;
+}
